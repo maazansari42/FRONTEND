@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 140 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 140 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 140 10% 15%;
+
+    --primary: 122 39% 49%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 122 39% 42%;
+    --primary-light: 122 39% 96%;
+
+    --secondary: 140 8% 92%;
+    --secondary-foreground: 140 10% 20%;
+
+    --muted: 140 8% 95%;
+    --muted-foreground: 140 8% 45%;
+
+    --accent: 122 39% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 140 8% 88%;
+    --input: 140 8% 90%;
+    --ring: 122 39% 49%;
+
+    --radius: 0.75rem;
+    
+    --gradient-hero: linear-gradient(135deg, hsl(122, 39%, 49%), hsl(122, 39%, 38%));
+    --gradient-card: linear-gradient(180deg, hsl(0, 0%, 100%), hsl(140, 8%, 98%));
+    --shadow-sm: 0 2px 8px hsla(140, 10%, 15%, 0.06);
+    --shadow-md: 0 4px 16px hsla(140, 10%, 15%, 0.1);
+    --shadow-lg: 0 8px 32px hsla(140, 10%, 15%, 0.15);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 140 15% 8%;
+    --foreground: 140 5% 95%;
+
+    --card: 140 15% 10%;
+    --card-foreground: 140 5% 95%;
+
+    --popover: 140 15% 10%;
+    --popover-foreground: 140 5% 95%;
+
+    --primary: 122 39% 49%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 122 39% 55%;
+    --primary-light: 122 39% 15%;
+
+    --secondary: 140 10% 15%;
+    --secondary-foreground: 140 5% 90%;
+
+    --muted: 140 10% 15%;
+    --muted-foreground: 140 5% 60%;
+
+    --accent: 122 39% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 140 10% 18%;
+    --input: 140 10% 18%;
+    --ring: 122 39% 49%;
+    
+    --gradient-hero: linear-gradient(135deg, hsl(122, 39%, 35%), hsl(122, 39%, 25%));
+    --gradient-card: linear-gradient(180deg, hsl(140, 15%, 10%), hsl(140, 15%, 12%));
+    --shadow-sm: 0 2px 8px hsla(0, 0%, 0%, 0.3);
+    --shadow-md: 0 4px 16px hsla(0, 0%, 0%, 0.4);
+    --shadow-lg: 0 8px 32px hsla(0, 0%, 0%, 0.5);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
